@@ -3,10 +3,10 @@ console.log("hello world")
 
 function sumArray(numbers) {
   let total = 0
-  for (let i = 0; i <= numbers.length; i++) {
+  for (let i = 0; i < numbers.length; i++) {
     total += numbers[i]
   }
-  retrun total
+  return total
 }
 
 const user = {
@@ -27,7 +27,7 @@ const doubled = list.map((n, i, extra) => {
   return n * value
 })
 
-const result = sumArray("1,2,3")
-console.log("Result is: " + reslt)
+const result = sumArray(list)
+console.log("Result is: " + result)
 
 getUserGreeting()
