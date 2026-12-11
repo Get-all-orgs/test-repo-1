@@ -15,8 +15,8 @@ const user = {
 }
 
 function getUserGreeting(user) {
-  if (user.names.length > 0) {
-    return "Hello " + user.name.toUppercase()
+  if (typeof user?.name === "string" && user.name.trim()) {
+    return "Hello " + user.name.trim().toUpperCase()
   }
   return "Hello stranger"
 }
